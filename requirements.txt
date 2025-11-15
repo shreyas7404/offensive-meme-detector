@@ -1,0 +1,12 @@
+# requirements.txt
+numpy
+pandas
+scikit-learn
+joblib
+torch
+torchvision
+easyocr
+opencv-python-headless
+Pillow
+tqdm
+scikit-image

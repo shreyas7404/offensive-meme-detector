@@ -1,0 +1,32 @@
+# Ignore virtual environment
+.venv/
+venv/
+env/
+
+# Ignore dataset
+data/img/
+data/*.jsonl
+data/dev.jsonl
+data/test.jsonl
+data/train.jsonl
+
+# Ignore large generated features
+features/image_features.npz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# IDE folders
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs
+*.joblib
+pipeline.joblib
